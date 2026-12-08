@@ -12,7 +12,7 @@ Published scripts will be listed here as they are added.
 |---|---|---|
 | No scripts published yet | New userscripts will appear in this catalog. | — |
 
-Browse the [\`scripts/\`](scripts/) directory for individual projects.
+Published userscripts are organized under \`scripts/<script-name>/\`.
 
 ## Installation
 
